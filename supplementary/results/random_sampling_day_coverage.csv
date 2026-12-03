@@ -1,0 +1,19 @@
+Storage Scenario,Storage Day,n
+Tc,3,3
+Tc,5,3
+Tc,7,3
+Tc,10,3
+Tc,12,3
+Tc,14,3
+Trt,3,3
+Trt,5,3
+Trt,7,3
+Trt,10,3
+Trt,12,1
+Trt,14,3
+Trtd,3,3
+Trtd,5,3
+Trtd,7,3
+Trtd,10,3
+Trtd,12,3
+Trtd,14,3

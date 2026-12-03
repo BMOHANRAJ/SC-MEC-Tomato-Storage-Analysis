@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript and the original dataset."
+title: "SC-MEC: Storage-Condition-Aware Multimodal Evidence Consistency Analysis"
+type: software
+version: 1.0.0
+date-released: 2026-12-04

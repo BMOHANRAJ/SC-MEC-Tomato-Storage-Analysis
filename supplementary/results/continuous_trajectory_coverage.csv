@@ -1,0 +1,10 @@
+Storage Scenario,Sample ID,n_observations,first_day,last_day,distinct_days
+Tc,1,10,3,14,10
+Tc,2,10,3,14,10
+Tc,3,10,3,14,10
+Trt,1,10,3,14,10
+Trt,2,10,3,14,10
+Trt,3,10,3,14,10
+Trtd,1,10,3,14,10
+Trtd,2,10,3,14,10
+Trtd,3,10,3,14,10
